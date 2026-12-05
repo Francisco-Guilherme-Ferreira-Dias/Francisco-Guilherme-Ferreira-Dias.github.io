@@ -1,0 +1,5 @@
+import { useState } from 'react';
+import { Menu, X } from 'lucide-react';
+import { ThemeToggle } from './ThemeToggle';
+const links=[['inicio','Início'],['sobre','Sobre'],['tecnologias','Tecnologias'],['experiencias','Experiências'],['projetos','Projetos'],['contato','Contato']];
+export function Header({name,theme,onToggle}:{name:string;theme:'light'|'dark';onToggle:()=>void}){const [open,setOpen]=useState(false);return <header className="header"><div className="shell nav"><a className="brand" href="#inicio">{name}<span>.</span></a><nav id="navigation" aria-label="Navegação principal" className={open?'nav-links open':'nav-links'}>{links.map(([id,label])=><a key={id} href={'#'+id} onClick={()=>setOpen(false)}>{label}</a>)}</nav><div className="flex items-center gap-2"><ThemeToggle theme={theme} onToggle={onToggle}/><button className="icon-button mobile-menu" aria-label={open?'Fechar menu':'Abrir menu'} aria-expanded={open} aria-controls="navigation" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button></div></div></header>}

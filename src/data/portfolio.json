@@ -1,0 +1,8 @@
+{
+  "profile": {"name":"Guilherme","title":"Desenvolvedor de Software","description":"Desenvolvimento full stack, com interesse em backend e foco em C# e .NET. Busco construir soluções úteis, organizadas e de fácil manutenção.","location":"Ceará, Brasil"},
+  "about": {"description":"Sou estudante de Ciência da Computação na UFC, na reta final da graduação. Minha trajetória inclui desenvolvimento de interfaces, integração com APIs e colaboração em projetos universitários. Atualmente, aprofundo meus conhecimentos em C# e desenvolvimento backend.","education":"Ciência da Computação · UFC Campus Russas"},
+  "skills":[{"category":"Front-end","items":["React","TypeScript","JavaScript","HTML","CSS"]},{"category":"Backend e dados","items":["C#",".NET","Node.js","NestJS","SQL","PostgreSQL"]},{"category":"Ferramentas e práticas","items":["Git","GitHub","APIs REST","Programação orientada a objetos"]}],
+  "experiences":[{"id":1,"name":"ProgeteQuest · UFC","role":"Estágio supervisionado | Desenvolvimento de software","description":"Implementação e testes de funcionalidades, integração entre front-end e backend e colaboração em equipe, incluindo o dashboard administrativo.","technologies":["React","TypeScript","NestJS","Git"]},{"id":2,"name":"Mais Informa · UFC","role":"Projeto de extensão | Desenvolvimento front-end","description":"Desenvolvimento de interfaces e funcionalidades em projeto de extensão universitária.","technologies":["Front-end"]}],
+  "projects":[],
+  "contact":{"email":"","github":"","linkedin":"","resume":""}
+}

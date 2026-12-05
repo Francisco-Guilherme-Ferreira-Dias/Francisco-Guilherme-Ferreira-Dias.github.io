@@ -1,0 +1,2 @@
+import type { Portfolio } from '../types/Portfolio';
+export function Skills({skills}:{skills:Portfolio['skills']}){return <section id="tecnologias" className="shell section"><div className="eyebrow">02 / STACK</div><h2>Tecnologias</h2><div className="skills-grid">{skills.map(s=><article className="panel" key={s.category}><h3>{s.category}</h3><div className="tags">{s.items.map(t=><span key={t}>{t}</span>)}</div></article>)}</div></section>}

@@ -1,0 +1,3 @@
+import type { Project } from '../types/Project';
+import { ArrowUpRight, Github } from 'lucide-react';
+export function ProjectCard({project:p}:{project:Project}){return <article className="panel project-card">{p.image&&<img src={p.image} alt={`Interface de ${p.name}`} loading="lazy"/>}<h3>{p.name}</h3><p>{p.description}</p><div className="tags">{p.technologies.map(t=><span key={t}>{t}</span>)}</div><div className="flex flex-wrap gap-4">{p.githubUrl&&<a className="inline-link" href={p.githubUrl} target="_blank" rel="noreferrer"><Github size={17}/> Código</a>}{p.demoUrl&&<a className="inline-link" href={p.demoUrl} target="_blank" rel="noreferrer">Demo <ArrowUpRight size={17}/></a>}</div></article>}
